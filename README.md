@@ -1,5 +1,7 @@
-# Barbara Forbes
+# ECO-SYS VS Code Extension Fabric
 
-![ Barbara Forbes ](https://github.com/Ba4bes.png?size=200)
+**Domain:** AI-assisted engineering
 
-GitHub profile: https://github.com/Ba4bes
+**Project concept:** Explore developer-facing AI workflows, model integration boundaries, evaluation, and human review.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
