@@ -1,53 +1,58 @@
-# ECO-SYS VS Code Extension Fabric
+<div align="center">
 
-> A local starter for VS Code Extension Fabric in AI-assisted developer workflows.
+# eco-vscode-extension-fabric
 
-## What this repository is for
+**ECO-SYS | Vscode Extension Fabric Project**
 
-This repository is the ECO-SYS starting point for **VS Code Extension Fabric**. Its focus is planning a developer request as a small, reviewable set of steps before implementation. Use it to explore the problem area, add domain rules, and validate changes locally.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-vscode-extension-fabric/blob/main/LICENSE)
+[![Technology: Node.js](https://img.shields.io/badge/Technology-Node.js-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-vscode-extension-fabric)
 
-## What it can do today
+</div>
 
-The browser demo returns a fixed example plan. The exported `buildPlan(prompt)` validates a prompt and returns four deterministic steps; it does not call an AI model or generate source code.
+---
 
-## What you will find
+## Overview
 
-- `src/core.js` — tested domain helpers for the developer workflow demo.
-- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
-- `public/` — the local interface and its styles.
-- `test/core.test.js` — unit and HTTP tests.
-- `docs/` — architecture and development notes.
-- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+**eco-vscode-extension-fabric** is the ECO-SYS project for independent software components and developer workflows. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-## What solution you get
+## Project layout
 
-A repeatable starting point for planning AI-assisted engineering work, with tests around prompt validation and the HTTP demo.
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
 
-The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+## Development
 
-## Run it
+The primary implementation technology is **Node.js**.
 
-Requirements: Node.js 22+ and npm 10+.
-
-```sh
+```powershell
 npm ci
 npm run dev
-```
-
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
-
-Run the checks before changing or sharing the starter:
-
-```sh
-npm run lint
 npm run build
 npm test
 ```
 
-## Next steps
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-Add a model/provider adapter only when needed, keep generated changes reviewable, and add tests for any new planning behavior.
+## ECO-SYS integration
 
-## Scope
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-vscode-extension-fabric/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-vscode-extension-fabric) | [README](https://github.com/simoouahbiGHALINOA/eco-vscode-extension-fabric#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-vscode-extension-fabric/blob/main/LICENSE)
+
+</div>
