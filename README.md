@@ -58,13 +58,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 💻 🛠️ ⚙️ 🧩 🧰 🍄 🦥 Vscode Extension Fabric
+## 💻 Vscode Extension Fabric
 
-**About:** VS Code Extension Fabric is an ECO-SYS project concept for AI-assisted engineering, documented in a dedicated repository.
+**About 🛠️:** VS Code Extension Fabric is an ECO-SYS project concept ⚙️ for AI-assisted engineering, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-vscode-extension-fabric/](https://simoouahbighalinoa.github.io/eco-vscode-extension-fabric/)
+🧩 **Website:** [https://simoouahbighalinoa.github.io/eco-vscode-extension-fabric/](https://simoouahbighalinoa.github.io/eco-vscode-extension-fabric/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍄
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦥 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
