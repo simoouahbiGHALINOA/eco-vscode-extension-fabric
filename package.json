@@ -1,5 +1,5 @@
 {
-  "name": "eco-vscode-extension-fabric",
+  "name": "@eco/vscode-extension-fabric",
   "version": "1.0.0",
   "private": true,
   "type": "module",
